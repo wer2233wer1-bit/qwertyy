@@ -1,0 +1,117 @@
+<!-- index.html (главная страница) -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Достопримечательности России</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: url('https://www.transparenttextures.com/patterns/light-paper-fibers.png');
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+    .container {
+      display: flex;
+      height: 90vh;
+    }
+    nav {
+      width: 20%;
+      background: #ecf0f1;
+      padding: 10px;
+    }
+    iframe {
+      width: 80%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://cdn-icons-png.flaticon.com/512/197/197408.png" width="40">
+  <marquee>Добро пожаловать на сайт «Достопримечательности России»!</marquee>
+</header>
+
+<div class="container">
+  <nav>
+    <ul>
+      <li><a href="home.html" target="content">Главная</a></li>
+      <li><a href="moscow.html" target="content">Москва</a></li>
+      <li><a href="peter.html" target="content">Санкт-Петербург</a></li>
+      <li><a href="baikal.html" target="content">Байкал</a></li>
+    </ul>
+  </nav>
+
+  <iframe name="content" src="home.html"></iframe>
+</div>
+
+</body>
+</html>
+
+
+<!-- home.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+</head>
+<body>
+<h2>Главная страница</h2>
+<p>Добро пожаловать! Выберите достопримечательность из меню.</p>
+
+<h3>Обратная связь:</h3>
+<form>
+  Имя: <input type="text"><br><br>
+  Комментарий:<br>
+  <textarea></textarea><br><br>
+  <input type="submit" value="Отправить">
+  <input type="reset" value="Очистить">
+</form>
+
+</body>
+</html>
+
+
+<!-- moscow.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"></head>
+<body>
+<h2>Москва</h2>
+<img src="aaa.webp" width="400">
+<p>Москва  столица России. Здесь находится Кремль и Красная площадь.</p>
+<a href="home.html" target="content">Назад на главную</a>
+</body>
+</html>
+
+
+<!-- peter.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"></head>
+<body>
+<h2>Санкт-Петербург</h2>
+<img src="R.jpg" width="400">
+<p>Санкт-Петербург — культурная столица России, известен Эрмитажем.</p>
+<a href="home.html" target="content">Назад на главную</a>
+</body>
+</html>
+
+
+<!-- baikal.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"></head>
+<body>
+<h2>Озеро Байкал</h2>
+<img src="Abraham-Lake.jpg" width="400">
+<p>Байкал — самое глубокое озеро в мире с кристально чистой водой.</p>
+<a href="home.html" target="content">Назад на главную</a>
+</body>
+</html>
